@@ -7,7 +7,7 @@
 | Testobjekt                | BlazorWebApp1(Identity program)                                                                                                   |
 | Ansvarlige                | Max                                                                                                                                             |
 | Testmiljø                 | visual studio, browser                                                                                                  |
-| Kriterier for godkendelse | - Funktioner skal kunne virke under de specificeret krav                                                        |
+| Kriterier for godkendelse | Funktioner skal kunne virke under de specificeret krav for vært test                                                        |
 | Værktøjer                 | xUnit, Bunit,  Moq                                                                                                                                            |
 | Testrapportering          | Resultater og afvigelser dokumenteres i et testsammendrag eller testrapport.                                                                                                          |
 
