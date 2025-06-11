@@ -6,7 +6,7 @@
 | Testtype                  | Black Box Test – funktionaliteten testes ud fra specifikationer.                                                                                                                      |
 | Testobjekt                | BlazorWebApp1(Identity program)                                                                                                   |
 | Ansvarlige                | Max                                                                                                                                             |
-| Testmiljø                 | visual studio                                                                                                  |
+| Testmiljø                 | visual studio, browser                                                                                                  |
 | Kriterier for godkendelse | - Funktioner skal kunne virke under de specificeret krav                                                        |
 | Værktøjer                 | xUnit, Bunit,  Moq                                                                                                                                            |
 | Testrapportering          | Resultater og afvigelser dokumenteres i et testsammendrag eller testrapport.                                                                                                          |
