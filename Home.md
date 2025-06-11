@@ -1,5 +1,15 @@
 # Testplan
 
+| **Punkt**                 | **Beskrivelse**                                                                                                                                                                       |
+|---------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Formål                    | Det her for en testplan for min webapp om hvordan tests skal være uden kendskab til systemetsinterne kodeinterne kode                                                                              |
+| Testtype                  | Black Box Test – funktionaliteten testes ud fra specifikationer.                                                                                                                      |
+| Testobjekt                | BlazorWebApp1(Identity program)                                                                                                   |
+| Ansvarlige                | Max                                                                                                                                             |
+| Testmiljø                 | visual studio                                                                                                  |
+| Kriterier for godkendelse | - Funktioner skal kunne virke under de specificeret krav                                                        |
+| Værktøjer                 | xUnit, Bunit,  Moq                                                                                                                                            |
+| Testrapportering          | Resultater og afvigelser dokumenteres i et testsammendrag eller testrapport.                                                                                                          |
 
 
 | **Funktion** | **Testdata** | **Forventet resultat** | **Bemærkninger** |
